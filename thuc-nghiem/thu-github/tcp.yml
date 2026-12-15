@@ -1,0 +1,49 @@
+name: tcp
+on:
+  push:
+    branches: [thu-cong-cu]
+permissions:
+  contents: read
+  statuses: write
+concurrency:
+  group: tcp-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Cài networkx và tcp-ga
+        run: pip install -e ".[default,test]" "tcp-ga @ git+https://github.com/trandai2401/tcp-ga@cf34d180be32ce49b193bd62d6aae9634b50957e"
+      - name: Lấy lịch sử kiểm thử
+        uses: actions/cache/restore@v6
+        with:
+          path: .tcp
+          key: tcp-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: tcp-
+      - name: Kiểm thử theo thứ tự ưu tiên
+        run: pytest --tcp --junitxml=report.xml --doctest-modules --pyargs networkx
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Ghi kết quả và tóm tắt
+        if: ${{ !cancelled() }}
+        run: tcp-ga record report.xml && tcp-ga report >> "$GITHUB_STEP_SUMMARY"
+      - name: Lưu lịch sử kiểm thử
+        if: ${{ !cancelled() }}
+        uses: actions/cache/save@v6
+        with:
+          path: .tcp
+          key: tcp-${{ github.run_id }}-${{ github.run_attempt }}
+      - if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: ket-qua
+          path: |
+            report.xml
+            .tcp/last-run.json
+          include-hidden-files: true

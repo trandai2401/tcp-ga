@@ -1,0 +1,41 @@
+name: chan-doan
+on:
+  push:
+    branches: [chan-doan]
+permissions:
+  contents: read
+jobs:
+  do:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { che: lai, gieo: 0, hat: 1 }
+          - { che: lai, gieo: 0, hat: 2 }
+          - { che: lai, gieo: 1, hat: 1 }
+          - { che: lai, gieo: 1, hat: 2 }
+          - { che: macdinh, gieo: 1, hat: 1 }
+          - { che: tron, gieo: 0, hat: 1 }
+          - { che: tron, gieo: 0, hat: 2 }
+          - { che: tron, gieo: 0, hat: 3 }
+          - { che: tron, gieo: 0, hat: 4 }
+          - { che: tron, gieo: 1, hat: 1 }
+          - { che: tron, gieo: 1, hat: 2 }
+          - { che: tron, gieo: 1, hat: 3 }
+          - { che: tron, gieo: 1, hat: 4 }
+    env:
+      CHE_DO: ${{ matrix.che }}
+      GIEO: ${{ matrix.gieo }}
+      HAT: ${{ matrix.hat }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -e ".[default,test]" "tcp-ga @ git+https://github.com/trandai2401/tcp-ga@main"
+      - run: |
+          lscpu | grep "Model name"
+          PYTHONPATH=.github pytest -q -s -rfE -p thutu --doctest-modules --pyargs networkx

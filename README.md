@@ -7,7 +7,7 @@ Gồm phần lõi, công cụ dòng lệnh, plugin pytest và thực nghiệm m�
 ## Dùng nhanh
 
 ```
-pip install tcp_ga-0.1.0-py3-none-any.whl     # hoặc: pip install -e . trong thư mục này
+pip install git+https://github.com/trandai2401/tcp-ga
 pytest --tcp --junitxml=report.xml            # sắp xếp, chạy, báo ngay khi có ca thất bại đầu tiên
 tcp-ga record report.xml                      # ghi kết quả vào kho; tự cập nhật trọng số khi đến lượt
 tcp-ga report                                 # in bảng tóm tắt dạng Markdown
@@ -68,7 +68,7 @@ permissions:
     key: tcp-${{ github.run_id }}-${{ github.run_attempt }}
 ```
 
-Đoạn cấu hình này chưa được chạy thật trên GitHub; việc gửi trạng thái mới được kiểm thử với máy chủ giả lập.
+Tệp cấu hình đầy đủ đã chạy thật trên bản fork của networkx: `thuc-nghiem/thu-github/tcp.yml`. Kết quả: `ket-qua/thu-github/README.md`.
 
 ## Khi có sự cố
 
@@ -78,6 +78,7 @@ Lỗi của công cụ không làm hỏng lần kiểm thử. Nếu kho lịch s
 
 - Chưa hỗ trợ chạy song song bằng `pytest-xdist`: các ca chạy theo thứ tự mặc định, có cảnh báo.
 - Không dùng `--tcp` cùng `--ff` hay `pytest-randomly`: thứ tự chạy vẫn do `--tcp` quyết định, nhưng "thứ tự mặc định" trong báo cáo sẽ là thứ tự mà các tùy chọn kia tạo ra.
+- Đổi thứ tự có thể làm hỏng những ca vốn phụ thuộc vào các ca chạy trước nó. Nếu các ca dùng chung bộ sinh số ngẫu nhiên, hãy đặt lại hạt trước mỗi ca như trong `thuc-nghiem/thu-github/conftest.py`; nếu chúng phụ thuộc nhau theo cách khác, khai báo trong `groups`.
 - Ca bị bỏ qua (skip) không được ghi vào kho, nên luôn được coi là ca mới.
 - Chỉ giữ 200 lần chạy gần nhất.
 
@@ -101,10 +102,12 @@ Lỗi của công cụ không làm hỏng lần kiểm thử. Nếu kho lịch s
 | `thuc-nghiem/muc1/` | Bộ mô phỏng CI và các script thực nghiệm |
 | `thuc-nghiem/muc1/QUY-TRINH.md` | Quy trình thực nghiệm, chốt trước khi chạy |
 | `thuc-nghiem/thu-cong-cu/` | Script thử công cụ trên networkx trong Docker |
+| `thuc-nghiem/thu-github/` | Cấu hình và script thử công cụ trên GitHub Actions |
 | `tests/` | Kiểm thử tự động |
 | `du-lieu/` | Dữ liệu tải về (không đưa vào Git, khoảng 813 MB) |
 | `ket-qua/muc1/` | Tham số đã chọn, số liệu thô, bảng và hình |
-| `ket-qua/thu-cong-cu/` | Kết quả lần thử công cụ trên networkx |
+| `ket-qua/thu-cong-cu/` | Kết quả lần thử công cụ trên networkx trong Docker |
+| `ket-qua/thu-github/` | Kết quả lần thử công cụ trên GitHub Actions |
 
 ## Cài đặt để phát triển
 
