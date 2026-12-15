@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tcp-ga"
+version = "0.1.0"
+description = "Ưu tiên ca kiểm thử hồi quy trong CI bằng trọng số tìm bởi giải thuật di truyền"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "pymoo>=0.6.1"]
+
+[project.scripts]
+tcp-ga = "tcp_ga.cli:main"
+
+[project.entry-points.pytest11]
+tcp-ga = "tcp_ga.pytest_plugin"
+
+[project.optional-dependencies]
+thuc-nghiem = ["pandas>=2.2", "scipy>=1.13", "matplotlib>=3.9"]
+test = ["pytest>=8", "pytest-xdist>=3"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tcp_ga"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["thuc-nghiem/muc1"]
+addopts = "-p pytester"

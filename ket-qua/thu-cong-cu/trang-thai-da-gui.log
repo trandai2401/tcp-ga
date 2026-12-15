@@ -1,0 +1,10 @@
+1797342357 bat dau 1
+1797342416.3 /repos/ai/do/statuses/commit1 success 11087 ca kiểm thử đã chạy, không có ca thất bại
+1797342418 bat dau 2
+1797342451.3 /repos/ai/do/statuses/commit2 failure Thất bại: networkx/generators/tests/test_joint_degree_seq.py::test_directed_joint_degree_graph
+1797342474 bat dau 3
+1797342475.9 /repos/ai/do/statuses/commit3 failure Thất bại: networkx/generators/tests/test_joint_degree_seq.py::test_directed_joint_degree_graph
+1797342529 bat dau 4
+1797342531.6 /repos/ai/do/statuses/commit4 failure Thất bại: networkx/algorithms/approximation/tests/test_traveling_salesman.py::TestSimulatedAnnealingTSP::test_failure_of_costs_too_high_whe…
+1797342586 bat dau 5
+1797342587.8 /repos/ai/do/statuses/commit5 failure Thất bại: networkx/algorithms/approximation/tests/test_traveling_salesman.py::TestSimulatedAnnealingTSP::test_failure_of_costs_too_high_whe…

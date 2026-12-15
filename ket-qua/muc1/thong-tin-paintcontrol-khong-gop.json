@@ -1,0 +1,42 @@
+{
+  "dataset": "paintcontrol",
+  "merge": false,
+  "reps": 30,
+  "params": {
+    "window": 20,
+    "decay": 0.6,
+    "every": 5,
+    "memory": 40,
+    "budget": 500,
+    "alpha": 0.2,
+    "tuning_cycles": 70,
+    "tuning_usable": 38,
+    "apfdc_best": 0.7615532982649752,
+    "apfdc_min": 0.6112011036782177,
+    "apfdc_median": 0.7381478341359956,
+    "kim_porter": {
+      "0.1": 0.6397862324353851,
+      "0.2": 0.6454003324113711,
+      "0.3": 0.6453601603182696,
+      "0.4": 0.6366766799574867,
+      "0.5": 0.6343298772684792,
+      "0.6": 0.6355300839840003,
+      "0.7": 0.6356120963735896,
+      "0.8": 0.6365404645779663,
+      "0.9": 0.6357007533379274
+    }
+  },
+  "executions": 25594,
+  "tests": 89,
+  "cycles": 352,
+  "failure_rate": 0.19363913417207157,
+  "eval_cycles": 282,
+  "eval_usable": 211,
+  "dropped_no_failure": 63.0,
+  "dropped_all_failed": 8.0,
+  "dropped_small": 0.0,
+  "suite_mean": 1937442.6205673758,
+  "timing": null,
+  "wall_seconds": 57.838300943374634,
+  "machine": "macOS-26.5.2-arm64-arm-64bit, 10 nhân, Python 3.12.14"
+}

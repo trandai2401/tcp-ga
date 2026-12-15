@@ -1,0 +1,42 @@
+{
+  "dataset": "gsdtsr",
+  "merge": false,
+  "reps": 10,
+  "params": {
+    "window": 20,
+    "decay": 0.8,
+    "every": 10,
+    "memory": 20,
+    "budget": 500,
+    "alpha": 0.1,
+    "tuning_cycles": 67,
+    "tuning_usable": 67,
+    "apfdc_best": 0.9140956790486424,
+    "apfdc_min": 0.9031193532352656,
+    "apfdc_median": 0.9103227105538132,
+    "kim_porter": {
+      "0.1": 0.8812640154180789,
+      "0.2": 0.8802603828876328,
+      "0.3": 0.8795164800551074,
+      "0.4": 0.8791511383227809,
+      "0.5": 0.8788246648943345,
+      "0.6": 0.8787445793275654,
+      "0.7": 0.8783129215493511,
+      "0.8": 0.8783046911558308,
+      "0.9": 0.8782802042114959
+    }
+  },
+  "executions": 1260618,
+  "tests": 5555,
+  "cycles": 336,
+  "failure_rate": 0.0025463701137061344,
+  "eval_cycles": 269,
+  "eval_usable": 217,
+  "dropped_no_failure": 52.0,
+  "dropped_all_failed": 0.0,
+  "dropped_small": 0.0,
+  "suite_mean": 192511747.43122676,
+  "timing": null,
+  "wall_seconds": 430.4138572216034,
+  "machine": "macOS-26.5.2-arm64-arm-64bit, 10 nhân, Python 3.12.14"
+}

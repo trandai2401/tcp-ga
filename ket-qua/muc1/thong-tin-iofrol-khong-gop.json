@@ -1,0 +1,42 @@
+{
+  "dataset": "iofrol",
+  "merge": false,
+  "reps": 30,
+  "params": {
+    "window": 10,
+    "decay": 0.9,
+    "every": 20,
+    "memory": 40,
+    "budget": 500,
+    "alpha": 0.4,
+    "tuning_cycles": 64,
+    "tuning_usable": 26,
+    "apfdc_best": 0.6739962797870913,
+    "apfdc_min": 0.6270249644024813,
+    "apfdc_median": 0.6455705952938599,
+    "kim_porter": {
+      "0.1": 0.6452489051079452,
+      "0.2": 0.6458658519741187,
+      "0.3": 0.6478797911164444,
+      "0.4": 0.6549063656338833,
+      "0.5": 0.6547696389355695,
+      "0.6": 0.6548245683904794,
+      "0.7": 0.6548245683904794,
+      "0.8": 0.6548245683904794,
+      "0.9": 0.6548245683904794
+    }
+  },
+  "executions": 32260,
+  "tests": 1941,
+  "cycles": 320,
+  "failure_rate": 0.2879417234965902,
+  "eval_cycles": 256,
+  "eval_usable": 167,
+  "dropped_no_failure": 37.0,
+  "dropped_all_failed": 47.0,
+  "dropped_small": 5.0,
+  "suite_mean": 10295300.23046875,
+  "timing": null,
+  "wall_seconds": 30.8871591091156,
+  "machine": "macOS-26.5.2-arm64-arm-64bit, 10 nhân, Python 3.12.14"
+}
