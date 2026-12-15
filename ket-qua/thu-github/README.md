@@ -34,4 +34,4 @@ Hai cột thời gian giữa tính từ lúc bước kiểm thử bắt đầu, 
 
 Cách xử lý: đặt lại hạt ngẫu nhiên trước mỗi ca (`thuc-nghiem/thu-github/conftest.py`). Dùng từ lần 6. Các lượt chẩn đoán: [chạy riêng trên x86](https://github.com/trandai2401/networkx/actions/runs/49583196647), [chạy lại 6 lần](https://github.com/trandai2401/networkx/actions/runs/49584411694), [13 phép so sánh](https://github.com/trandai2401/networkx/actions/runs/49584883950). Trong các lượt chạy lại thứ tự của lần 5 có thêm một dòng "1 error": đó là do script chẩn đoán quên đóng tệp, không phải lỗi của networkx hay của công cụ.
 
-Cấu hình đã dùng: `thuc-nghiem/thu-github/tcp.yml`. Tệp kết quả JUnit XML của lần 2–8: `report-lan-*.xml.gz`.
+Cấu hình đã dùng: `thuc-nghiem/thu-github/tcp.yml`. Tệp kết quả JUnit XML của lần 1–8: `report-lan-*.xml.gz`.
