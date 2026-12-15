@@ -1,0 +1,456 @@
+{
+ "hat": 2026,
+ "loi": [
+  {
+   "ma": 13,
+   "tep": "networkx/generators/random_graphs.py",
+   "dong": 1062,
+   "dau": 8,
+   "cuoi": 11,
+   "cu": " < ",
+   "moi": " <= ",
+   "dang": "biên",
+   "sua": "< -> <=",
+   "ket_luan": "chọn",
+   "so_that_bai": 1,
+   "that_bai": [
+    "networkx/generators/tests/test_random_graphs.py::TestGeneratorsRandom::test_random_graph"
+   ]
+  },
+  {
+   "ma": 8,
+   "tep": "networkx/algorithms/planarity.py",
+   "dong": 331,
+   "dau": 29,
+   "cuoi": 34,
+   "cu": " and ",
+   "moi": " or ",
+   "dang": "điều kiện",
+   "sua": "and -> or",
+   "ket_luan": "chọn",
+   "so_that_bai": 41,
+   "that_bai": [
+    "networkx/algorithms/planarity.py::networkx.algorithms.planarity.check_planarity",
+    "networkx/algorithms/planarity.py::networkx.algorithms.planarity.is_planar",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_comp",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_counterexample_planar",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_edge_removal_from_planar_embedding",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_goldner_harary",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_graph1",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_graph2",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_graph3",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_graph_planar_embedding_to_undirected[Graph]",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_graph_planar_embedding_to_undirected[MultiGraph]",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_k3_3",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_k5",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_loop",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_multiple_components_non_planar",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_multiple_components_planar",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_non_planar1",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_non_planar_digraph",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_non_planar_multigraph",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_non_planar_with_selfloop",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_planar_digraph",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_planar_embedding_to_undirected_invalid_parameters[False-True]",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_planar_embedding_to_undirected_invalid_parameters[True-False]",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_planar_embedding_to_undirected_invalid_parameters[True-True]",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_planar_multigraph",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_planar_with_selfloop",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_simple_planar_graph",
+    "networkx/algorithms/tests/test_planarity.py::TestLRPlanarity::test_single_component",
+    "networkx/algorithms/tests/test_planarity.py::TestPlanarEmbeddingClass::test_faces_cycle_graph_and_half_edge_partition",
+    "networkx/algorithms/tests/test_planarity.py::TestPlanarEmbeddingClass::test_faces_disconnected_components_return_component_local_boundary_walks",
+    "networkx/algorithms/tests/test_planarity.py::TestPlanarEmbeddingClass::test_faces_isolated_nodes_have_no_faces",
+    "networkx/algorithms/tests/test_planarity.py::TestPlanarEmbeddingClass::test_faces_k4_match_euler_formula",
+    "networkx/algorithms/tests/test_planarity.py::TestPlanarEmbeddingClass::test_faces_tree_has_single_face_walk_with_repeated_vertices",
+    "networkx/drawing/layout.py::networkx.drawing.layout.planar_layout",
+    "networkx/drawing/nx_pylab.py::networkx.drawing.nx_pylab.draw_planar",
+    "networkx/drawing/tests/test_layout.py::TestLayout::test_center_parameter",
+    "networkx/drawing/tests/test_layout.py::TestLayout::test_smoke_int",
+    "networkx/drawing/tests/test_layout.py::TestLayout::test_smoke_string",
+    "networkx/drawing/tests/test_pylab.py::test_draw[draw_planar]",
+    "networkx/generators/classic.py::networkx.generators.classic.dorogovtsev_goltsev_mendes_graph",
+    "networkx/generators/tests/test_classic.py::TestGeneratorClassic::test_dorogovtsev_goltsev_mendes_graph"
+   ]
+  },
+  {
+   "ma": 7,
+   "tep": "networkx/algorithms/planar_drawing.py",
+   "dong": 134,
+   "dau": 31,
+   "cuoi": 34,
+   "cu": " + ",
+   "moi": " - ",
+   "dang": "toán tử",
+   "sua": "+ -> -",
+   "ket_luan": "chọn",
+   "so_that_bai": 4,
+   "that_bai": [
+    "networkx/algorithms/tests/test_planar_drawing.py::test_graph1",
+    "networkx/algorithms/tests/test_planar_drawing.py::test_graph2",
+    "networkx/algorithms/tests/test_planar_drawing.py::test_grid_graph",
+    "networkx/drawing/layout.py::networkx.drawing.layout.planar_layout"
+   ]
+  },
+  {
+   "ma": 23,
+   "tep": "networkx/algorithms/community/centrality.py",
+   "dong": 147,
+   "dau": 29,
+   "cuoi": 32,
+   "cu": " > ",
+   "moi": " >= ",
+   "dang": "biên",
+   "sua": "> -> >=",
+   "ket_luan": "chọn",
+   "so_that_bai": 4,
+   "that_bai": [
+    "networkx/algorithms/community/tests/test_centrality.py::TestGirvanNewman::test_directed",
+    "networkx/algorithms/community/tests/test_centrality.py::TestGirvanNewman::test_most_valuable_edge",
+    "networkx/algorithms/community/tests/test_centrality.py::TestGirvanNewman::test_selfloops",
+    "networkx/algorithms/community/tests/test_centrality.py::TestGirvanNewman::test_undirected"
+   ]
+  },
+  {
+   "ma": 2,
+   "tep": "networkx/algorithms/coloring/equitable_coloring.py",
+   "dong": 96,
+   "dau": 20,
+   "cuoi": 24,
+   "cu": " == ",
+   "moi": " != ",
+   "dang": "điều kiện",
+   "sua": "== -> !=",
+   "ket_luan": "chọn",
+   "so_that_bai": 4,
+   "that_bai": [
+    "networkx/algorithms/coloring/tests/test_coloring.py::TestColoring::test_case_V_plus_not_in_A_cal",
+    "networkx/algorithms/coloring/tests/test_coloring.py::TestColoring::test_cast_no_solo",
+    "networkx/algorithms/coloring/tests/test_coloring.py::TestColoring::test_hard_prob",
+    "networkx/algorithms/coloring/tests/test_coloring.py::TestColoring::test_hardest_prob"
+   ]
+  },
+  {
+   "ma": 11,
+   "tep": "networkx/algorithms/richclub.py",
+   "dong": 95,
+   "dau": 32,
+   "cuoi": 35,
+   "cu": " > ",
+   "moi": " >= ",
+   "dang": "biên",
+   "sua": "> -> >=",
+   "ket_luan": "chọn",
+   "so_that_bai": 11,
+   "that_bai": [
+    "networkx/algorithms/richclub.py::networkx.algorithms.richclub.rich_club_coefficient",
+    "networkx/algorithms/tests/test_richclub.py::test_rich_club_invalid_n_samples",
+    "networkx/algorithms/tests/test_richclub.py::test_rich_club_leq_3_nodes_normalized",
+    "networkx/algorithms/tests/test_richclub.py::test_rich_club_leq_3_nodes_unnormalized",
+    "networkx/algorithms/tests/test_richclub.py::test_rich_club_zero_division_error",
+    "networkx/algorithms/tests/test_richclub.py::test_richclub",
+    "networkx/algorithms/tests/test_richclub.py::test_richclub2",
+    "networkx/algorithms/tests/test_richclub.py::test_richclub3",
+    "networkx/algorithms/tests/test_richclub.py::test_richclub4",
+    "networkx/algorithms/tests/test_richclub.py::test_richclub_normalized",
+    "networkx/algorithms/tests/test_richclub.py::test_richclub_seed"
+   ]
+  },
+  {
+   "ma": 9,
+   "tep": "networkx/generators/lattice.py",
+   "dong": 274,
+   "dau": 32,
+   "cuoi": 35,
+   "cu": " + ",
+   "moi": " - ",
+   "dang": "toán tử",
+   "sua": "+ -> -",
+   "ket_luan": "chọn",
+   "so_that_bai": 3,
+   "that_bai": [
+    "networkx/generators/tests/test_lattice.py::TestTriangularLatticeGraph::test_directed",
+    "networkx/generators/tests/test_lattice.py::TestTriangularLatticeGraph::test_lattice_points",
+    "networkx/generators/tests/test_lattice.py::TestTriangularLatticeGraph::test_periodic"
+   ]
+  },
+  {
+   "ma": 10,
+   "tep": "networkx/algorithms/shortest_paths/generic.py",
+   "dong": 510,
+   "dau": 13,
+   "cuoi": 17,
+   "cu": " == ",
+   "moi": " != ",
+   "dang": "điều kiện",
+   "sua": "== -> !=",
+   "ket_luan": "chọn",
+   "so_that_bai": 4,
+   "that_bai": [
+    "networkx/algorithms/shortest_paths/generic.py::networkx.algorithms.shortest_paths.generic.all_shortest_paths",
+    "networkx/algorithms/shortest_paths/tests/test_generic.py::TestGenericPath::test_all_shortest_paths",
+    "networkx/algorithms/shortest_paths/tests/test_generic.py::TestGenericPath::test_all_shortest_paths_raise",
+    "networkx/algorithms/shortest_paths/tests/test_generic.py::TestGenericPath::test_bad_method"
+   ]
+  },
+  {
+   "ma": 3,
+   "tep": "networkx/algorithms/approximation/kcomponents.py",
+   "dong": 306,
+   "dau": 32,
+   "cuoi": 35,
+   "cu": " - ",
+   "moi": " + ",
+   "dang": "toán tử",
+   "sua": "- -> +",
+   "ket_luan": "chọn",
+   "so_that_bai": 11,
+   "that_bai": [
+    "networkx/algorithms/approximation/kcomponents.py::networkx.algorithms.approximation.kcomponents.k_components",
+    "networkx/algorithms/approximation/tests/test_kcomponents.py::TestAntiGraph::test_core_number",
+    "networkx/algorithms/approximation/tests/test_kcomponents.py::TestAntiGraph::test_degree",
+    "networkx/algorithms/approximation/tests/test_kcomponents.py::TestAntiGraph::test_degree_thingraph",
+    "networkx/algorithms/approximation/tests/test_kcomponents.py::test_example_1",
+    "networkx/algorithms/approximation/tests/test_kcomponents.py::test_example_1_detail_3_and_4",
+    "networkx/algorithms/approximation/tests/test_kcomponents.py::test_highly_connected_gnp_graph",
+    "networkx/algorithms/approximation/tests/test_kcomponents.py::test_karate_0",
+    "networkx/algorithms/approximation/tests/test_kcomponents.py::test_karate_1",
+    "networkx/algorithms/approximation/tests/test_kcomponents.py::test_torrents_and_ferraro_graph",
+    "networkx/algorithms/approximation/tests/test_kcomponents.py::test_two_icosahedra_with_connector_nodes"
+   ]
+  }
+ ],
+ "commit": [
+  {
+   "so": 1,
+   "viec": "chu_thich",
+   "loi": null,
+   "tep": "networkx/algorithms/summarization.py"
+  },
+  {
+   "so": 2,
+   "viec": "chu_thich",
+   "loi": null,
+   "tep": "networkx/algorithms/tournament.py"
+  },
+  {
+   "so": 3,
+   "viec": "chu_thich",
+   "loi": null,
+   "tep": "networkx/algorithms/tree/decomposition.py"
+  },
+  {
+   "so": 4,
+   "viec": "dua_loi",
+   "loi": 0
+  },
+  {
+   "so": 5,
+   "viec": "chu_thich",
+   "loi": 0,
+   "tep": "networkx/readwrite/json_graph/adjacency.py"
+  },
+  {
+   "so": 6,
+   "viec": "chu_thich",
+   "loi": 0,
+   "tep": "networkx/algorithms/boundary.py"
+  },
+  {
+   "so": 7,
+   "viec": "sua_loi",
+   "loi": null,
+   "sua": 0
+  },
+  {
+   "so": 8,
+   "viec": "chu_thich",
+   "loi": null,
+   "tep": "networkx/algorithms/smallworld.py"
+  },
+  {
+   "so": 9,
+   "viec": "dua_loi",
+   "loi": 1
+  },
+  {
+   "so": 10,
+   "viec": "chu_thich",
+   "loi": 1,
+   "tep": "networkx/algorithms/centrality/closeness.py"
+  },
+  {
+   "so": 11,
+   "viec": "chu_thich",
+   "loi": 1,
+   "tep": "networkx/utils/configs.py"
+  },
+  {
+   "so": 12,
+   "viec": "sua_loi",
+   "loi": null,
+   "sua": 1
+  },
+  {
+   "so": 13,
+   "viec": "chu_thich",
+   "loi": null,
+   "tep": "networkx/algorithms/minors/contraction.py"
+  },
+  {
+   "so": 14,
+   "viec": "chu_thich",
+   "loi": null,
+   "tep": "networkx/algorithms/matching.py"
+  },
+  {
+   "so": 15,
+   "viec": "dua_loi",
+   "loi": 2
+  },
+  {
+   "so": 16,
+   "viec": "sua_loi",
+   "loi": null,
+   "sua": 2
+  },
+  {
+   "so": 17,
+   "viec": "dua_loi",
+   "loi": 3
+  },
+  {
+   "so": 18,
+   "viec": "chu_thich",
+   "loi": 3,
+   "tep": "networkx/generators/nonisomorphic_trees.py"
+  },
+  {
+   "so": 19,
+   "viec": "sua_loi",
+   "loi": null,
+   "sua": 3
+  },
+  {
+   "so": 20,
+   "viec": "chu_thich",
+   "loi": null,
+   "tep": "networkx/algorithms/community/__init__.py"
+  },
+  {
+   "so": 21,
+   "viec": "dua_loi",
+   "loi": 4
+  },
+  {
+   "so": 22,
+   "viec": "sua_loi",
+   "loi": null,
+   "sua": 4
+  },
+  {
+   "so": 23,
+   "viec": "chu_thich",
+   "loi": null,
+   "tep": "networkx/algorithms/operators/unary.py"
+  },
+  {
+   "so": 24,
+   "viec": "chu_thich",
+   "loi": null,
+   "tep": "networkx/algorithms/approximation/ramsey.py"
+  },
+  {
+   "so": 25,
+   "viec": "dua_loi",
+   "loi": 5
+  },
+  {
+   "so": 26,
+   "viec": "chu_thich",
+   "loi": 5,
+   "tep": "networkx/algorithms/traversal/edgedfs.py"
+  },
+  {
+   "so": 27,
+   "viec": "sua_loi",
+   "loi": null,
+   "sua": 5
+  },
+  {
+   "so": 28,
+   "viec": "chu_thich",
+   "loi": null,
+   "tep": "networkx/algorithms/traversal/depth_first_search.py"
+  },
+  {
+   "so": 29,
+   "viec": "dua_loi",
+   "loi": 6
+  },
+  {
+   "so": 30,
+   "viec": "sua_loi",
+   "loi": null,
+   "sua": 6
+  },
+  {
+   "so": 31,
+   "viec": "chu_thich",
+   "loi": null,
+   "tep": "networkx/generators/random_graphs.py"
+  },
+  {
+   "so": 32,
+   "viec": "dua_loi",
+   "loi": 7
+  },
+  {
+   "so": 33,
+   "viec": "chu_thich",
+   "loi": 7,
+   "tep": "networkx/generators/atlas.py"
+  },
+  {
+   "so": 34,
+   "viec": "sua_loi",
+   "loi": null,
+   "sua": 7
+  },
+  {
+   "so": 35,
+   "viec": "chu_thich",
+   "loi": null,
+   "tep": "networkx/algorithms/centrality/current_flow_betweenness.py"
+  },
+  {
+   "so": 36,
+   "viec": "chu_thich",
+   "loi": null,
+   "tep": "networkx/classes/digraph.py"
+  },
+  {
+   "so": 37,
+   "viec": "dua_loi",
+   "loi": 8
+  },
+  {
+   "so": 38,
+   "viec": "chu_thich",
+   "loi": 8,
+   "tep": "networkx/readwrite/adjlist.py"
+  },
+  {
+   "so": 39,
+   "viec": "chu_thich",
+   "loi": 8,
+   "tep": "networkx/algorithms/centrality/reaching.py"
+  },
+  {
+   "so": 40,
+   "viec": "sua_loi",
+   "loi": null,
+   "sua": 8
+  }
+ ]
+}

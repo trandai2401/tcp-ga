@@ -1,0 +1,1 @@
+{"xong": true, "that_bai": ["networkx/algorithms/tests/test_planar_drawing.py::test_graph1", "networkx/algorithms/tests/test_planar_drawing.py::test_graph2", "networkx/algorithms/tests/test_planar_drawing.py::test_grid_graph", "networkx/drawing/layout.py::networkx.drawing.layout.planar_layout"], "ma_thoat": 1, "so_ca": 11087}
