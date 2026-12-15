@@ -1,0 +1,50 @@
+name: loc-loi
+on:
+  push:
+    branches: [loc-loi]
+permissions:
+  contents: read
+jobs:
+  loc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        ma: [goc1, goc2, goc3, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+             19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -e ".[default,test]"
+      - name: Chạy hai thứ tự
+        env:
+          MA: ${{ matrix.ma }}
+        run: |
+          case "$MA" in
+            goc*) export HAT_TRON="${MA#goc}" ;;
+            *) python .muc2/loi.py ap-dung . .muc2/ung-vien.json "$MA" && git diff -U0 ;;
+          esac
+          mkdir ra
+          for t in macdinh tron; do
+            rm -f moc-thoi-gian.json
+            THU_TU=$t timeout 480 pytest -q --tb=no -p no:cacheprovider --doctest-modules --pyargs networkx || true
+            T=$t python - <<'PY'
+          import json, os
+          try:
+              m = json.load(open("moc-thoi-gian.json"))
+          except FileNotFoundError:
+              m = {"ma_thoat": None, "ca_that_bai": []}
+          kq = {"xong": m["ma_thoat"] in (0, 1), "that_bai": m["ca_that_bai"], **{k: m.get(k) for k in ("ma_thoat", "so_ca")}}
+          json.dump(kq, open(f"ra/loc-{os.environ['MA']}-{os.environ['T']}.json", "w"), ensure_ascii=False)
+          print(kq["xong"], len(kq["that_bai"]), kq["that_bai"][:5])
+          PY
+          done
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with:
+          name: loc-${{ matrix.ma }}
+          path: ra

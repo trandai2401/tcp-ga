@@ -1,0 +1,8 @@
+# Tham số chỉnh trên GSDTSR ở mức 1
+window = 20
+decay = 0.8
+every = 10
+memory = 20
+min_failed_runs = 5
+budget = 500
+seed = 0

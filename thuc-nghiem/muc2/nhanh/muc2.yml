@@ -1,0 +1,68 @@
+name: muc2
+on:
+  push:
+    branches: [thuc-nghiem]
+permissions:
+  contents: read
+  statuses: write
+concurrency:
+  group: muc2-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  test:
+    name: ${{ matrix.config }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false        # A thất bại không được hủy B và C
+      matrix:
+        include:
+          - { config: A, args: "-p no:cacheprovider", path: "khong-dung" }
+          - { config: B, args: "--ff", path: ".pytest_cache" }
+          - { config: C, args: "--tcp", path: ".tcp" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Cài đặt
+        run: pip install -q -e ".[default,test]" "tcp-ga @ git+https://github.com/trandai2401/tcp-ga@@SHA@" && pip freeze > thu-vien.txt
+      - name: Lấy lịch sử
+        if: matrix.config != 'A'
+        uses: actions/cache/restore@v6
+        with:
+          path: ${{ matrix.path }}
+          key: hist-${{ matrix.config }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: hist-${{ matrix.config }}-
+      - name: Kiểm thử
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          date +%s.%N > t0.txt
+          pytest ${{ matrix.args }} --junitxml=report.xml --doctest-modules --pyargs networkx
+      - name: Ghi kết quả
+        if: ${{ !cancelled() && matrix.config == 'C' }}
+        run: |
+          cp .tcp/last-run.json last-run.json
+          tcp-ga record report.xml
+          tcp-ga report | tee bao-cao.md >> "$GITHUB_STEP_SUMMARY"
+          cp .tcp/history.sqlite history.sqlite
+      - name: Lưu lịch sử
+        if: ${{ !cancelled() && matrix.config != 'A' }}
+        uses: actions/cache/save@v6
+        with:
+          path: ${{ matrix.path }}
+          key: hist-${{ matrix.config }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with:
+          name: ket-qua-${{ matrix.config }}
+          path: |
+            report.xml
+            t0.txt
+            moc-thoi-gian.json
+            thu-vien.txt
+            last-run.json
+            bao-cao.md
+            history.sqlite
