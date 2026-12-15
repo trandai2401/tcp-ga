@@ -1,0 +1,223 @@
+{
+ "so": 39,
+ "viec": "chu_thich",
+ "loi": 8,
+ "sha": "0d9c4a9ea865ebc477ca719af5379d861b5252c9",
+ "run_id": 49624220788,
+ "url": "https://github.com/trandai2401/networkx/actions/runs/49624220788",
+ "tao_luc": "2026-12-15T19:11:57Z",
+ "chay_lai": [],
+ "trang_thai": [
+  {
+   "state": "failure",
+   "description": "Thất bại: networkx/algorithms/approximation/tests/test_kcomponents.py::TestAntiGraph::test_degree",
+   "created_at": "2026-12-15T19:12:45Z",
+   "context": "tcp-ga"
+  }
+ ],
+ "cong_viec": {
+  "B": {
+   "ket_luan": "failure",
+   "bat_dau": "2026-12-15T19:11:59Z",
+   "ket_thuc": "2026-12-15T19:14:53Z",
+   "buoc": {
+    "Set up job": [
+     "2026-12-15T19:12:00Z",
+     "2026-12-15T19:12:01Z",
+     "success"
+    ],
+    "Run actions/checkout@v7": [
+     "2026-12-15T19:12:01Z",
+     "2026-12-15T19:12:03Z",
+     "success"
+    ],
+    "Run actions/setup-python@v7": [
+     "2026-12-15T19:12:03Z",
+     "2026-12-15T19:12:06Z",
+     "success"
+    ],
+    "Cài đặt": [
+     "2026-12-15T19:12:06Z",
+     "2026-12-15T19:12:26Z",
+     "success"
+    ],
+    "Lấy lịch sử": [
+     "2026-12-15T19:12:26Z",
+     "2026-12-15T19:12:27Z",
+     "success"
+    ],
+    "Kiểm thử": [
+     "2026-12-15T19:12:27Z",
+     "2026-12-15T19:14:47Z",
+     "failure"
+    ],
+    "Ghi kết quả": [
+     "2026-12-15T19:14:47Z",
+     "2026-12-15T19:14:47Z",
+     "skipped"
+    ],
+    "Lưu lịch sử": [
+     "2026-12-15T19:14:47Z",
+     "2026-12-15T19:14:49Z",
+     "success"
+    ],
+    "Run actions/upload-artifact@v7": [
+     "2026-12-15T19:14:49Z",
+     "2026-12-15T19:14:50Z",
+     "success"
+    ],
+    "Post Run actions/setup-python@v7": [
+     "2026-12-15T19:14:50Z",
+     "2026-12-15T19:14:50Z",
+     "skipped"
+    ],
+    "Post Run actions/checkout@v7": [
+     "2026-12-15T19:14:50Z",
+     "2026-12-15T19:14:51Z",
+     "success"
+    ],
+    "Complete job": [
+     "2026-12-15T19:14:51Z",
+     "2026-12-15T19:14:51Z",
+     "success"
+    ]
+   }
+  },
+  "A": {
+   "ket_luan": "failure",
+   "bat_dau": "2026-12-15T19:11:59Z",
+   "ket_thuc": "2026-12-15T19:14:42Z",
+   "buoc": {
+    "Set up job": [
+     "2026-12-15T19:12:00Z",
+     "2026-12-15T19:12:02Z",
+     "success"
+    ],
+    "Run actions/checkout@v7": [
+     "2026-12-15T19:12:02Z",
+     "2026-12-15T19:12:03Z",
+     "success"
+    ],
+    "Run actions/setup-python@v7": [
+     "2026-12-15T19:12:03Z",
+     "2026-12-15T19:12:07Z",
+     "success"
+    ],
+    "Cài đặt": [
+     "2026-12-15T19:12:07Z",
+     "2026-12-15T19:12:28Z",
+     "success"
+    ],
+    "Lấy lịch sử": [
+     "2026-12-15T19:12:28Z",
+     "2026-12-15T19:12:28Z",
+     "skipped"
+    ],
+    "Kiểm thử": [
+     "2026-12-15T19:12:28Z",
+     "2026-12-15T19:14:37Z",
+     "failure"
+    ],
+    "Ghi kết quả": [
+     "2026-12-15T19:14:37Z",
+     "2026-12-15T19:14:37Z",
+     "skipped"
+    ],
+    "Lưu lịch sử": [
+     "2026-12-15T19:14:37Z",
+     "2026-12-15T19:14:37Z",
+     "skipped"
+    ],
+    "Run actions/upload-artifact@v7": [
+     "2026-12-15T19:14:37Z",
+     "2026-12-15T19:14:39Z",
+     "success"
+    ],
+    "Post Run actions/setup-python@v7": [
+     "2026-12-15T19:14:39Z",
+     "2026-12-15T19:14:39Z",
+     "skipped"
+    ],
+    "Post Run actions/checkout@v7": [
+     "2026-12-15T19:14:39Z",
+     "2026-12-15T19:14:39Z",
+     "success"
+    ],
+    "Complete job": [
+     "2026-12-15T19:14:39Z",
+     "2026-12-15T19:14:39Z",
+     "success"
+    ]
+   }
+  },
+  "C": {
+   "ket_luan": "failure",
+   "bat_dau": "2026-12-15T19:11:59Z",
+   "ket_thuc": "2026-12-15T19:15:08Z",
+   "buoc": {
+    "Set up job": [
+     "2026-12-15T19:12:00Z",
+     "2026-12-15T19:12:02Z",
+     "success"
+    ],
+    "Run actions/checkout@v7": [
+     "2026-12-15T19:12:02Z",
+     "2026-12-15T19:12:03Z",
+     "success"
+    ],
+    "Run actions/setup-python@v7": [
+     "2026-12-15T19:12:03Z",
+     "2026-12-15T19:12:07Z",
+     "success"
+    ],
+    "Cài đặt": [
+     "2026-12-15T19:12:07Z",
+     "2026-12-15T19:12:29Z",
+     "success"
+    ],
+    "Lấy lịch sử": [
+     "2026-12-15T19:12:29Z",
+     "2026-12-15T19:12:30Z",
+     "success"
+    ],
+    "Kiểm thử": [
+     "2026-12-15T19:12:30Z",
+     "2026-12-15T19:14:59Z",
+     "failure"
+    ],
+    "Ghi kết quả": [
+     "2026-12-15T19:14:59Z",
+     "2026-12-15T19:15:01Z",
+     "success"
+    ],
+    "Lưu lịch sử": [
+     "2026-12-15T19:15:01Z",
+     "2026-12-15T19:15:03Z",
+     "success"
+    ],
+    "Run actions/upload-artifact@v7": [
+     "2026-12-15T19:15:03Z",
+     "2026-12-15T19:15:05Z",
+     "success"
+    ],
+    "Post Run actions/setup-python@v7": [
+     "2026-12-15T19:15:05Z",
+     "2026-12-15T19:15:05Z",
+     "skipped"
+    ],
+    "Post Run actions/checkout@v7": [
+     "2026-12-15T19:15:05Z",
+     "2026-12-15T19:15:05Z",
+     "success"
+    ],
+    "Complete job": [
+     "2026-12-15T19:15:05Z",
+     "2026-12-15T19:15:05Z",
+     "success"
+    ]
+   }
+  }
+ },
+ "van_de": [],
+ "so_lan_trong_kho": 39
+}

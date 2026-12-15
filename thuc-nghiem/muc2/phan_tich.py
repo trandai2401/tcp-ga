@@ -6,6 +6,7 @@ import gzip
 import json
 import sqlite3
 import statistics as st
+import tempfile
 from datetime import datetime
 from pathlib import Path
 
@@ -66,6 +67,11 @@ def mot_commit(thu_muc, ds_loi):
     return h
 
 
+def mo_kho(dich):
+    """Giải nén kho lịch sử của cấu hình C (bản sau commit cuối) vào `dich`."""
+    dich.write_bytes(gzip.decompress((RA / "tho" / "history.sqlite.gz").read_bytes()))
+
+
 def so(x, n=1):
     return "–" if x is None else f"{x:.{n}f}".replace(".", ",")
 
@@ -100,9 +106,12 @@ def main():
     o += ["", "## Lỗi đã đưa vào", "", "| Lỗi | Dạng | Vị trí | Sửa | Số ca thất bại |", "|---|---|---|---|---|"]
     for i, l in enumerate(chuoi["loi"]):
         o.append(f"| {i + 1} | {l['dang']} | `{l['tep']}:{l['dong']}` | `{l['sua']}` | {len(l['that_bai'])} |")
-    with sqlite3.connect(RA / "tho" / "history.sqlite") as db:
+    with tempfile.TemporaryDirectory() as tam:
+        mo_kho(Path(tam) / "history.sqlite")
+        db = sqlite3.connect(Path(tam) / "history.sqlite")
         chay = db.execute("SELECT sort_seconds, record_seconds FROM runs ORDER BY run_id").fetchall()
         w = db.execute("SELECT run_id, w1, w2, w3, w4, w5, w6, w7, fitness, train_seconds FROM weights ORDER BY run_id").fetchall()
+        db.close()
     tong = {c: [h[c]["tong"] for h in ds] for c in "ABC"}
     them = [(a or 0) + (b or 0) for a, b in chay]
     o += ["", "## Chi phí và hoạt động", "", "| Tiêu chí | Kết quả |", "|---|---|",

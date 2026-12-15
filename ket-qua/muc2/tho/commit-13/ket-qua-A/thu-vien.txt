@@ -1,0 +1,35 @@
+about-time==4.2.1
+alive-progress==3.3.0
+autograd==1.9.1
+cffi==2.1.1
+cma==4.6.0
+contourpy==1.4.0
+coverage==7.18.0
+cycler==0.12.1
+Deprecated==3.0.1
+execnet==2.1.2
+fonttools==4.69.1
+graphemeu==0.7.2
+iniconfig==2.3.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+moocore==0.3.2
+-e git+https://github.com/trandai2401/networkx@e267c19a3e773fff047eeae2865220bb50f52342#egg=networkx
+numpy==2.5.5
+packaging==26.4
+pandas==3.1.2
+pillow==13.0.0
+platformdirs==4.15.1
+pluggy==1.7.0
+pycparser==3.12
+Pygments==2.21.0
+pymoo==0.6.2
+pyparsing==3.3.3
+pytest==9.2.0
+pytest-cov==7.1.0
+pytest-xdist==3.9.0
+python-dateutil==4.0.0
+scipy==1.18.1
+tcp-ga @ git+https://github.com/trandai2401/tcp-ga@cb903e8811862dbb0d0e9322370b1410728fcdef
+tzdata==2026.6
+wrapt==2.5.2

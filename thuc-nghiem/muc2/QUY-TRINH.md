@@ -57,4 +57,4 @@ Báo cáo trung vị và từng commit. Không kiểm định thống kê vì ch
 
 ## Thay đổi sau khi đã thấy kết quả
 
-Chưa có.
+Không đổi quy tắc nào. Thêm một phân tích ngoài quy trình (`doi_chung.py`): so cách sắp xếp của công cụ với các cách đơn giản trên cùng lịch sử. Kết quả được ghi rõ là phân tích thêm. Kho lịch sử và `last-run.json` được nén lại sau khi tải về.

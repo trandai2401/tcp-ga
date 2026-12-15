@@ -2,7 +2,7 @@
 
 Ưu tiên ca kiểm thử hồi quy trong CI: chấm điểm mỗi ca bằng bảy đặc trưng lấy từ lịch sử kiểm thử, với bộ trọng số do giải thuật di truyền tìm và cập nhật định kỳ.
 
-Gồm phần lõi, công cụ dòng lệnh, plugin pytest và thực nghiệm mức 1 (dữ liệu ABB, Google).
+Gồm phần lõi, công cụ dòng lệnh, plugin pytest, thực nghiệm mức 1 (dữ liệu ABB, Google) và mức 2 (40 commit của networkx trên GitHub Actions).
 
 ## Dùng nhanh
 
@@ -101,11 +101,13 @@ Lỗi của công cụ không làm hỏng lần kiểm thử. Nếu kho lịch s
 | `src/tcp_ga/cli.py` | Các lệnh `record`, `train`, `report`, `order` |
 | `thuc-nghiem/muc1/` | Bộ mô phỏng CI và các script thực nghiệm |
 | `thuc-nghiem/muc1/QUY-TRINH.md` | Quy trình thực nghiệm, chốt trước khi chạy |
+| `thuc-nghiem/muc2/` | Quy trình, script đưa lỗi, đẩy commit, phân tích mức 2 |
 | `thuc-nghiem/thu-cong-cu/` | Script thử công cụ trên networkx trong Docker |
 | `thuc-nghiem/thu-github/` | Cấu hình và script thử công cụ trên GitHub Actions |
 | `tests/` | Kiểm thử tự động |
 | `du-lieu/` | Dữ liệu tải về (không đưa vào Git, khoảng 813 MB) |
 | `ket-qua/muc1/` | Tham số đã chọn, số liệu thô, bảng và hình |
+| `ket-qua/muc2/` | Nhận xét, bảng số liệu, hình và kết quả thô của 40 commit |
 | `ket-qua/thu-cong-cu/` | Kết quả lần thử công cụ trên networkx trong Docker |
 | `ket-qua/thu-github/` | Kết quả lần thử công cụ trên GitHub Actions |
 
